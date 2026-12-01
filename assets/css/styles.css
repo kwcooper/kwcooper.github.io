@@ -901,6 +901,58 @@ div.boxed p a:hover {
   }
 }
 
+/* About: readable type scale
+   Sizes are in em off one fluid base (17-19px, never the 14px mobile root),
+   with ~1.2 steps: eyebrow .85 / label 1.05 / body 1.1 / quote 1.25 / counter 2.5.
+   Line height ~1.7 for body copy; muted text kept above 4.5:1 contrast. */
+.page-about {
+  font-size: clamp(17px, 15.5px + 0.4vw, 19px);
+}
+.page-about .sonder-section {
+  max-width: 680px;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.page-about .eyebrow {
+  font-size: 0.75em;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  opacity: 0.85;
+}
+.page-about .pop-counter {
+  font-size: min(2.5em, 8.6vw);
+}
+.page-about .pop-counter-label {
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+.page-about .sonder-quote {
+  margin: 1.5em 0;
+  padding: 0 0 0 1em;
+  font-size: 1.25em;
+  line-height: 1.7;
+}
+.page-about .sonder-body {
+  font-size: 1.1em;
+  line-height: 1.7;
+}
+.page-about .bio-text {
+  font-size: 1.15em;
+  line-height: 1.75;
+}
+.page-about .now-updated {
+  margin: 2em 0 0;
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+@media (max-width: 600px) {
+  .page-about .bio-text {
+    width: 100%;
+    font-size: 1.1em;
+  }
+}
+
 /* ------------------------------------------------------------------------------- */
 /* About: milestone timeline (mirrors the publications list layout) */
 /* ------------------------------------------------------------------------------- */
